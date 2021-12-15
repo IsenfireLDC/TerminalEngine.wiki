@@ -7,6 +7,7 @@ Dependency listing by source file.
  - area.hpp
  - field.hpp
  - pos.hpp
+ - render.hpp
 
 ##### events.hpp
  - utils.hpp
@@ -26,6 +27,5 @@ Dependency listing by source file.
 ##### render.hpp
  - field.hpp
  - pos.hpp
- - entity.hpp
 
 ##### utils.hpp
